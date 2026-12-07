@@ -15294,12 +15294,7 @@ void loop() {
       setupEventListeners();
       startSimulationLoop();
 
-      const savedProjects = getSavedProjectsList();
-      if (savedProjects.length > 0) {
-        showStartScreen();
-      } else {
-        createNewProjectAndEnter('Mi Proyecto Electrónico');
-      }
+      showStartScreen();
     }
 
     window.addEventListener('DOMContentLoaded', initApp);
